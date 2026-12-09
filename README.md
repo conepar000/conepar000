@@ -3,7 +3,7 @@
 <h2>👨‍💻 Information Technology/Cybersecurity Projects:</h2>
 
 - <b>Active Directory Home Lab</b>
-  - [Setting Permissions and GPOs](https://github.com/joshmadakor1/Algorithms-Practice)
+  - [Setting Permissions and GPOs](https://github.com/conepar000/ActiveDirectoryLab/tree/main)
 - <b>Spiceworks Lab</b>
   - [Setting up groups, assigning tickets, solving](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964) <b><i>(blahblah)</b></i>
 
