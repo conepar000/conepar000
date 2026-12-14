@@ -4,8 +4,8 @@
 
 - <b>Active Directory Home Lab</b>
   - [Setting Permissions and GPOs](https://github.com/conepar000/ActiveDirectoryLab/tree/main)
-- <b>Spiceworks Lab</b>
-  - [Setting up groups, assigning tickets, solving](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964) <b><i>(blahblah)</b></i>
+- <b>ServiceNow Ticketing Lab</b>
+  - [Setting up groups, assigning tickets, solving](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964)
 
 <h2>📄 Certifications</h2>
 
@@ -16,13 +16,14 @@
 <h2>📺 Popular YouTube Videos</h2>
 
 - [Tutorial Active Directory Home Lab](https://www.youtube.com/watch?v=a83ASGn_V_s)
+- [Tutorial ServiceNow Ticketing Home Lab](https://www.youtube.com/watch?v=a83ASGn_V_s)
 
 
 <h2> 🤳 Connect with me:</h2>
 
-[<img align="left" alt="JoshMadakor | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="JoshMadakor | Gmail" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/gmail.svg" />][Gmail]
+[<img align="left" alt="ParkerCone | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
+[<img align="left" alt="ParkerCone | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+[<img align="left" alt="ParkerCone | Gmail" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/gmail.svg" />][Gmail]
 
 [youtube]: https://www.youtube.com/channel/UCtrEfw_gPJ95TWV_5igNSCQ
 [Gmail]: mailto:parkercone02@gmail.com
