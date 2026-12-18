@@ -5,7 +5,7 @@
 - <b>Active Directory Home Lab</b>
   - [Setting Permissions and GPOs](https://github.com/conepar000/ActiveDirectoryLab/tree/main)
 - <b>ServiceNow Ticketing Lab</b>
-  - [Setting up groups, assigning tickets, solving](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964)
+  - [Setting up groups, assigning tickets, solving](https://github.com/conepar000/ServiceNow-Ticketing-Lab/tree/main)
 
 <h2>📄 Certifications</h2>
 
