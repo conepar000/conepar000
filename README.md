@@ -27,7 +27,7 @@
 
 [youtube]: https://www.youtube.com/channel/UCtrEfw_gPJ95TWV_5igNSCQ
 [Gmail]: mailto:parkercone02@gmail.com
-[linkedin]: www.linkedin.com/in/parker-cone
+[linkedin]: https://www.linkedin.com/in/parker-cone
 
 <!--
 **joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
