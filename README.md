@@ -18,6 +18,9 @@
 - [Tutorial Active Directory Home Lab](http://www.youtube.com/@ParkerConeCyber)
 - [Tutorial ServiceNow Ticketing Home Lab](http://www.youtube.com/@ParkerConeCyber)
 
+<h2>📖 Personally Coded Project: Book Quest Website</h2>
+
+- [Book Quest](https://github.com/conepar000/read-quest/blob/main/README.md)
 
 <h2> 🤳 Connect with me:</h2>
 
